@@ -1,10 +1,10 @@
-# Sea Battle for iPhone
+# Splash Armada for iPhone
 
 [Support](#support) · [Privacy Policy](#privacy-policy)
 
 ## Support
 
-For help, feedback or privacy questions, email [n-vart@bk.ru](mailto:n-vart@bk.ru). This is the support page for the iPhone game by n-vart.
+For help, feedback or privacy questions, email [n-vart@bk.ru](mailto:n-vart@bk.ru). This is the support page for Splash Armada, an iPhone game by n-vart.
 
 If something went wrong, include your iPhone model, iOS version and what you did just before the problem. Please leave out passwords, sign-in codes, saved game files and other players’ personal details.
 
@@ -24,7 +24,7 @@ Choose **Continue** for a saved local game. If a match with a friend disconnects
 
 Last updated December 16, 2026
 
-This policy covers the Sea Battle iPhone game by n-vart and this support page. The game has no advertising, third-party analytics or cross-app tracking. The developer does not run a game server or receive a copy of your match history.
+This policy covers the Splash Armada iPhone game by n-vart and this support page. The game has no advertising, third-party analytics or cross-app tracking. The developer does not run a game server or receive a copy of your match history.
 
 ### On your iPhone
 
