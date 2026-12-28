@@ -8,17 +8,29 @@ For help, feedback or privacy questions, email [n-vart@bk.ru](mailto:n-vart@bk.r
 
 If something went wrong, include your iPhone model, iOS version and what you did just before the problem. Please leave out passwords, sign-in codes, saved game files and other players’ personal details.
 
+### How do I start practice?
+
+On the **Play** tab of the main menu, tap the speaker icon in the top-right corner. In **Settings**, tap **Practice**. This option is only available from the main menu.
+
+The **How to Play** screen opens with the entire fleet visible. Practice shots don’t affect your saved match, history or rating. Tap **Got It** to return to the menu.
+
 ### How do I aim?
 
-Pull the ball down. Drag left to aim right, or right to aim left. The dotted line shows the flight path and the gold ring shows the likely landing area. A stronger pull increases both distance and spread. Release to fire or slide back to the start to cancel. Tap the question mark in the menu to practice.
+Pull the ball down. Drag left to aim right, or right to aim left. The dotted line shows the flight path and the gold ring shows the likely landing area. A stronger pull increases both distance and spread.
+
+Release to fire, or slide back to the starting point to cancel. If you keep aiming for three seconds, the shot fires automatically with your current direction and power.
 
 ### Can I play without Game Center?
 
-Yes. Tap **Play**. If no one connects within five seconds, you can keep playing locally. For a private match, both players need Game Center. Choose **Play with a Friend** to send an invitation.
+Yes. Tap **Play**. If no one connects within five seconds, the game automatically finds a local opponent.
+
+For a private match, both players need Game Center. Tap **Play with a Friend**, then **Invite a Friend**.
 
 ### How do I resume a match?
 
-Choose **Continue** for a saved local game. If a match with a friend disconnects, use the same iPhone and Game Center account, select **Resume with a Friend** and invite the same person. Avoid deleting the app while a match is in progress.
+Choose **Continue** for a saved local game.
+
+If a match with a friend disconnects, use the same iPhone and Game Center account. Tap **Play with a Friend**, choose **Resume with a Friend** and invite the same person. Avoid deleting the app while a match is in progress.
 
 ## Privacy Policy
 
