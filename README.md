@@ -8,12 +8,6 @@ For help, feedback or privacy questions, email [n-vart@bk.ru](mailto:n-vart@bk.r
 
 If something went wrong, include your iPhone model, iOS version and what you did just before the problem. Please leave out passwords, sign-in codes, saved game files and other players’ personal details.
 
-### How do I start practice?
-
-On the **Play** tab of the main menu, tap the speaker icon in the top-right corner. In **Settings**, tap **Practice**. This option is only available from the main menu.
-
-The **How to Play** screen opens with the entire fleet visible. Practice shots don’t affect your saved match, history or rating. Tap **Got It** to return to the menu.
-
 ### How do I aim?
 
 Pull the ball down. Drag left to aim right, or right to aim left. The dotted line shows the flight path and the gold ring shows the likely landing area. A stronger pull increases both distance and spread.
